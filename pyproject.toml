@@ -1,11 +1,13 @@
 [project]
-name = "blank-app-template"
+name = "crypto-website-automation"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Application Streamlit pour récupérer les données des cryptomonnaies via l'API CoinMarketCap."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas",
+    "requests",
 ]
 
 [tool.uv]
